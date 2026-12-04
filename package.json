@@ -1,0 +1,53 @@
+{
+  "name": "ai-ready-audit",
+  "version": "0.1.0",
+  "description": "Checks if ChatGPT, Claude, Perplexity and Google AI can find, read and cite your website or store: AI crawler access in robots.txt and your firewall, llms.txt, sitemap, server-rendered content, JSON-LD schema (Product, Organization, FAQ) and meta tags.",
+  "type": "module",
+  "bin": {
+    "ai-ready-audit": "bin/ai-ready-audit.js"
+  },
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "keywords": [
+    "geo",
+    "aeo",
+    "ai-seo",
+    "llms.txt",
+    "robots.txt",
+    "gptbot",
+    "chatgpt",
+    "claude",
+    "perplexity",
+    "schema.org",
+    "json-ld",
+    "ecommerce",
+    "product-schema",
+    "ai-search",
+    "seo-audit"
+  ],
+  "author": "Ahmad Zia (https://www.ahmadzia.com)",
+  "license": "MIT",
+  "homepage": "https://www.ahmadzia.com/tools/ai-ready-audit",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MuhammadAhmadZia/ai-ready-audit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/MuhammadAhmadZia/ai-ready-audit/issues"
+  }
+}
