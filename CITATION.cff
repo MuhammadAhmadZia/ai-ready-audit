@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "ai-ready-audit: Check whether ChatGPT, Claude, Perplexity and Google AI can find and cite your site"
+version: 0.1.0
+date-released: "2026-12-17"
+license: MIT
+type: software
+authors:
+  - family-names: Zia
+    given-names: Muhammad Ahmad
+    affiliation: "Department of Computer Science & IT, The University of Lahore"
+    orcid: "https://orcid.org/0000-0002-3208-6246"
+    website: "https://www.ahmadzia.com"
+repository-code: "https://github.com/MuhammadAhmadZia/ai-ready-audit"
+url: "https://www.ahmadzia.com/tools/ai-ready-audit"
+keywords:
+  - ai visibility
+  - generative engine optimization
+  - answer engine optimization
+  - llms txt
+  - gptbot
+  - ai crawlers
